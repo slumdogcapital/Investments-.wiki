@@ -1,0 +1,1 @@
+And welcome to my investing Github. In the following pages you will find explanations for my significant investments over the past 4 years, my 
