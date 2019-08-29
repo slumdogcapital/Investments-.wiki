@@ -1,0 +1,1 @@
+Apple, Nvidia, Paypal 
