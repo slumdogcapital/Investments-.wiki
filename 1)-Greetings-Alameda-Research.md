@@ -1,1 +1,0 @@
-and welcome to Slumdog Capital's Github. In the following pages, I recap the investments Slumdog Capital has made over the past 4 years, successful or otherwise. I detail reasons for entry, exit, performance, and takeaways. I created this Github  to demonstrate my research abilities, quantitative background, and potential to contribute to the trading team. 
