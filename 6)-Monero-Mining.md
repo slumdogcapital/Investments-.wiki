@@ -1,1 +1,3 @@
-S
+I have been mining Monero on and off as a hobby on my personal computers for about 2 years. From June 2017 - December 2018, I mined on 2 2012 macbook pros. When those mac books became FUBAR, I joined the PC Master Race, mining with xmr-stak via the SupportXMR.com pool (https://supportxmr.com/#/home) on an AMD Ryzen 2700 CPU and an NVIDIA RTX 2070 GPU for about 1.3 kH/s at max capacity. My power costs are less than ~$.11/W, thanks to my landlord's solar panels. Over the past 9 months of on and off mining (my mining PC is also my work/ gaming station), I have profited 0.1999471214 XMR. 
+
+It ain't much, but it's honest work. Monero from a privacy standpoint better fulfills the original "peer-to-peer version of electronic cash" Nakamoto wrote about in the abstract of their whitepaper. Bitcoin is only pseudo anonymous as we all know. Monero is significantly more anonymous, if not perfectly anonymous. And while there exists a strong possibility that a) Bitcoin  
