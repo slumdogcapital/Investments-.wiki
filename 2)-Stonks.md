@@ -1,3 +1,5 @@
+I traded stocks for 2 years before before going all in on crypto in May 2017. During those 2 years, my strategy was to 
+
 September 2015 - May 2017 
 
 1) Nvidia
