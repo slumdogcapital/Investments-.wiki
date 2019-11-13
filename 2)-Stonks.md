@@ -10,5 +10,5 @@ September 2015 - May 2017
 
 4) AT&T - My first purchase of AT&T was on. Nothing much to see here. AT&T's stock has essentially done nothing over the past 4 years, but it offered a 5% annualized dividend that fit in with my risk management goal. I classified AT&T as a hedge opportunity. 
 
-5) Kratos Defense & Security Solutions - My first purchase of Kratos was on . Ah my pride and joy, just kidding. But in all seriousness, I take a lot of pleasure in the performance of this company. Kratos was a dinky little 
+5) Kratos Defense & Security Solutions - My first purchase of Kratos was on . Ah my pride and joy, just kidding. I liken Kratos to finding  When I found Kratos, it was a puny defense stock trading at less than ~$2.  But in all seriousness, I take a lot of pleasure in the performance of this company's stock price. Kratos was a dinky little defense company that I found through Seeking Alpha. The company had massive debt, but kept getting defense contracts. I'm a bit of a military science student, I took a "military science history" class with a bunch of ROTC students at Uni (I was the only civilian in the class). There I learned of the dominance of the predator/ reaper drones the U.S. Military uses from [General Atomics](https://www.fool.com/investing/general/2015/02/15/when-general-atomics-makes-a-drone-this-other-comp.aspx). 
 
