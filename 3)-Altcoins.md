@@ -1,6 +1,6 @@
 May 2017 - December 2018
 
-My altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase from around   in may 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges. 
+My altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase from around $80-120 in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading my eth for various shitcoins. 
 
 To date, I have had accounts with: 
 
@@ -8,19 +8,19 @@ Bitmex, Binance (discontinued), Bittrex, Bitmax, Coinbase Pro, Gemini, Poloniex 
 
 My strategy was to accumulate as many coins of projects I was long term bullish about. The model was to dollar-average cost into projects. A portion of my portfolio in USD to buy Eth dips, a portion of my Eth stack to buy alt dips. I'm not a maximalist in any sense; I thought eth was cheaper than bitcoin not only from a market cap standpoint, but also to send between exchanges/ wallets.  
 
-Naturally a majority of my time was spent filtering out hundreds of projects that I was not bullish on. I determined my investment. Given that this industry is only ~10 years old, a majority of my time was filtering out dozens if not hundreds of blockchain projects I was not bullish on. 
+Given that this industry is only ~10 years old, a majority of my time was filtering out dozens if not hundreds of blockchain projects I was not bullish on. 
 
-My fundamental analysis was based on examining each individual project as holistically and thoroughly as possible. Looking at the following factors in no particular order: 
+My fundamental analysis was based on examining each individual project as holistically and thoroughly as possible. Reading their whitepapers, looking through their repositories, joining their stack exchanges, meeting them at conferences/ university blockchain club events, interacting with them on Telegram/ Discord, and engaging with the Crypto Twitter community. Generally, I looked at the following factors in no particular order: 
 
 1) Market: Does the market have a need for the project? Is there any utility provided? Are there competitors? How do they stack up? Is there a clear niche for this token? Bitcoin solved the double payment problem and introduced digital scarcity, decentralized computing. Eth the first smart contract platform and the blockchain upon which most coins are built on, Monero the default privacy coin. What market niche does this project serve, is it necessary/ useful, and is it part of a long-term trend in the future? 
 
 2) Tokenomics: What is the actual token used for? Is it a security or utility token? Is it supposed to be a store of value? Does the project even need the token to function? 
 
-3) [Developers](https://www.youtube.com/watch?v=Vhh_GeBPOhs): Who is developing this? Is it an open source project or closed? How diverse/ large is the development team? What were the developers doing before this project? What is their track record?  
+3) [Developers](https://www.youtube.com/watch?v=Vhh_GeBPOhs): Who is developing this? Is it an open source project or closed? How diverse/ large is the development team? What were the developers doing before this project? What is their track record? Where are the developers located? Are they in 1 country or spread out? How many are there? 
 
 4) Software: If verifiable, what is the actual code being produced? Can you verify if it is actual meaningful code or is the team producing vaporware? 
 
-5) Token Distribution: How was the ICO conducted? What percentage of coins is distributed to the public? How many are controlled by the top 100 addressses, insiders, founders, etc? 
+5) Token Distribution: How was the ICO conducted? What percentage of coins were distributed to the public? How many are controlled by the top 100 addressses, insiders, founders, etc? 
 
 6) Liquidity: How many exchanges/ pairs are there and how liquid are those pairs? Can you easily enter/ exit positions or will your orders struggle to get filled? 
 
@@ -28,9 +28,16 @@ My fundamental analysis was based on examining each individual project as holist
 
 6) User base: How many organic users are actually using the project? 
 
-With this framework, I narrowed down my list of possible investments to Eth, Neo, Augur. From about ~$30K in ~100 $ETH in May/ June 2017, I traded my way to 902 $NEO, $500 REP, ~<200 $GAS, and some private equity in a Slovenian Crypto trading start-up, for about $233K in January 2018. I took some profit, paid for a few living expenses, but I mainly continued trading these assets and was absolutely slaughtered by the bear market of 2018. After the final capitulation in December, I decided to take a break from trading and re-evaulate my whole investing strategy. My shitcoin portfolio had dwindled to less than the stock portfolio I started investing in crypto with. I needed to change up the game plan, not just for my portfolio, but for my trading career. 
+With this framework, I narrowed down my list of possible investments to Eth, Neo, Augur. 
 
-After a couple weeks on the drawing board, I concluded that the next bull market is years away. It'll be a long, choppy road to the next altseason. Exchanges are closing off services to the U.S., and selling my alt portfolio into USD/ BTC/ ETH right would not only be selling the bottom, but also the amount of USD/ BTC/ ETH I would have would in no circumstances be a life changing sum of money within the next 2-5 years. I decided to convert the rest of my eth, neo, augur stack into Elastos and Nash exchange, later adding Alameda Research Token *cough* I mean FTT. 
+1) Eth - Vitalik's a genius. Largest development community, fair distribution, and most importantly, the blockchain upon which most coins on coinmarketcap are built on or borrow from. Even most of its competitors at the time used the same consensus mechanism as Eth with some minor tweaks. 
+2) Neo - Interesting consensus mechanism compared to Eth. I did not buy into the "Chinese Ethereum" hype, but I thought the delegated Byzantine Fault Tolerance consensus mechanism was interesting at the time, as well as the 2 token model with the ability to program smart contracts in multiple languages outside of Solidity.
+3) Augur - decentralized prediction markets are interesting, but my main interest in Augur was as a speculative instrument. One of the lowest floats in all of crypto, only $11,000,000, with 80% of the ICO distributed to the public. I was excited as well by Augur's potential solution to the oracle problem, but as time went on, my investment thesis in Augur weakened and I eventually exited (more on that later). 
+
+
+From about ~$30K in ~100 $ETH in May/ June 2017, I traded my way to 902 $NEO, $500 REP, ~<200 $GAS, and some private equity in a Slovenian Crypto trading start-up, for about $233K in January 2018. I took some profit, paid for a few living expenses, but I mainly continued trading these assets and was absolutely slaughtered by the bear market of 2018. After the final capitulation in November/ December, I decided to take a break from trading and re-evaulate my whole portfolio/ investing strategy. My shitcoin portfolio had dwindled to less than the stock portfolio I started investing in crypto with. I needed to change up the game plan, not just for my portfolio, but for my career. 
+
+After a couple weeks on the drawing board, I concluded that the next bull market is years away. It'll be a long, choppy road to the next altseason. Exchanges are closing off services to the U.S., and selling my alt portfolio into USD/ BTC/ ETH right would not only be selling the bottom, but also the amount of USD/ BTC/ ETH I would have would in no circumstances be a life changing sum of money within the next 2-5 years. End of December/ early January, I decided to convert the rest of my eth, neo, augur stack into Elastos and Nash exchange, later in August 2019 adding Alameda Research Token *cough* I mean FTT. My goal was to accumulate large bags of small cap alts that are leading 
 
 Additionally, I really wanted to improve my trading. Crypto's volatility is the greatest trading opportunity in the history of finance, and I was not going to walk away from the table just because of a few small losses. Every great trader/ investor from James Simons to Ben Horowitz has experienced setbacks in their careers; it was the lessons they learnt and how they improved that made them the juggernauts they are today. I would be no different. 
 
