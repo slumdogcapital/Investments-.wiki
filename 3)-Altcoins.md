@@ -42,7 +42,7 @@ My fundamental analysis was based on examining each individual project as holist
 
 6) User base: How many organic users are actually using the project? 
 
-With this framework, I narrowed down my list of possible investments to Eth, Neo, Augur.
+With this framework, I narrowed down my list of possible coins to trade to Eth, Neo, Augur.
 
 1) Eth - Vitalik's a genius. Largest development community, fair distribution, and most importantly, the blockchain upon which most coins on coinmarketcap are built on or borrow from. Even most of its competitors at the time used the same consensus mechanism as Eth with some minor tweaks. 
 2) Neo - Interesting consensus mechanism compared to Eth. I did not buy into the "Chinese Ethereum" hype, but I thought the delegated Byzantine Fault Tolerance consensus mechanism was interesting at the time, as well as the 2 token model with the ability to program smart contracts in multiple languages.
