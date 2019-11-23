@@ -1,14 +1,28 @@
 May 2017 - December 2018
 
-My altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase from around $80-120 in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading my eth for various shitcoins. 
+My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down.  
 
 To date, I have had accounts with: 
 
-Bitmex, Binance (discontinued), Bittrex, Bitmax, Coinbase Pro, Gemini, Poloniex (discontinued), Nash, TOKOK, Huobi (discontinued), Etherdelta (discontinued), Forkdelta, RialtoTrade (discontinued), MyEtherWallet.  
+Bitmex
+Binance (discontinued)
+Bittrex
+Bitmax
+Coinbase 
+Gemini
+Poloniex (discontinued)
+Kraken
+Nash
+TOKOK
+Huobi (discontinued) 
+Etherdelta (discontinued)
+Forkdelta
+RialtoTrade (discontinued)
 
-My strategy was to accumulate as many coins of projects I was long term bullish about. The model was to dollar-average cost into projects--portion of my portfolio in USD to buy Eth dips, a portion of my Eth stack to buy alt dips. I'm not a maximalist in any sense; I thought eth was cheaper than bitcoin not only from a market cap standpoint, but also to send between exchanges/ wallets.  
 
-Given that this industry is only ~10 years old, a majority of my time was filtering out dozens if not hundreds of blockchain projects I was not bullish on. 
+I started with around $30K. My strategy was to accumulate as many coins of projects I was long term bullish about. The model was to dollar-average cost into projects--portion of my portfolio in USD to buy Eth dips, a portion of my Eth stack to buy alt dips. I'm not a maximalist in any sense; I thought eth was cheaper than bitcoin not only from a market cap standpoint, but also to send between exchanges/ wallets.  
+
+Given that this industry is only ~10 years old, a majority of my time was spent filtering out dozens if not hundreds of blockchain projects I was not bullish on. 
 
 My fundamental analysis was based on examining each individual project as holistically and thoroughly as possible. Reading their whitepapers, looking through their repositories, joining their stack exchanges, meeting them at conferences/ university blockchain club events, interacting with them on Telegram/ Discord, and engaging with the Crypto Twitter community. Generally, I looked at the following factors in no particular order: 
 
@@ -31,15 +45,15 @@ My fundamental analysis was based on examining each individual project as holist
 With this framework, I narrowed down my list of possible investments to Eth, Neo, Augur.
 
 1) Eth - Vitalik's a genius. Largest development community, fair distribution, and most importantly, the blockchain upon which most coins on coinmarketcap are built on or borrow from. Even most of its competitors at the time used the same consensus mechanism as Eth with some minor tweaks. 
-2) Neo - Interesting consensus mechanism compared to Eth. I did not buy into the "Chinese Ethereum" hype, but I thought the delegated Byzantine Fault Tolerance consensus mechanism was interesting at the time, as well as the 2 token model with the ability to program smart contracts in multiple languages in
-3) Augur - decentralized prediction markets are interesting, but my main interest in Augur was as a speculative instrument. One of the lowest floats in all of crypto, only $11,000,000, with 80% of the total token supply distributed to the public in the ICO. I was excited as well by Augur's potential solution to the oracle problem; I was actually a participant of their stack exchange when they were still in beta.  but as time went on, my investment thesis in Augur weakened and I eventually exited (more on that later).
+2) Neo - Interesting consensus mechanism compared to Eth. I did not buy into the "Chinese Ethereum" hype, but I thought the delegated Byzantine Fault Tolerance consensus mechanism was interesting at the time, as well as the 2 token model with the ability to program smart contracts in multiple languages.
+3) Augur - decentralized prediction markets are interesting, but my main interest in Augur was as a speculative instrument. One of the lowest floats in all of crypto, only $11,000,000, with 80% of the total token supply distributed to the public in the ICO. Augur presented an interesting solution to the oracle problem, but as the technical obstacles began to mount
 
 
 From about ~$30K in ~100 $ETH in May/ June 2017, I traded my way to 902 $NEO, $500 REP, ~<200 $GAS, and some private equity in a Slovenian Crypto trading start-up, for about $233K in January 2018. I took some profit, paid for a few living expenses, but I mainly continued trading these assets and was absolutely slaughtered by the bear market of 2018. After the final capitulation in November/ December, I decided to take a break from trading and re-evaulate my whole portfolio/ investing strategy. My shitcoin portfolio had dwindled to less than the stock portfolio I started investing in crypto with. So I changed up the gameplan. 
 
-After a couple weeks on the drawing board, I concluded that road to the next altseason will be long and choppy. Exchanges are closing off services to the U.S., and selling my alt portfolio into USD/ BTC/ ETH right would not only be selling the all time low, but also the amount of USD/ BTC/ ETH I would have would in no circumstances be a life changing sum of money within the next 2-5 years. End of December/ early January, I decided to convert the rest of my eth, neo, augur stack into 2 low cap alts that I thought at the time were going to make some noise in the future, regardless of market sentiment; projects/ companies that were contributing either new technology or a new business model that would have a significant impact in crypto. 
+2 weeks on the drawing board and I came up with my new plan. I concluded that road to the next altseason will be long, choppy, and unpredicatable. I theorized that crypto market cycles move in waves, with the previous waves newcomers profiting off the inexperience and greed of the newcomers of the next wave. Additionally, exchanges are closing off services to the U.S., and selling my alt portfolio into USD/ BTC/ ETH right would not only be selling the all time low, but also the amount of USD/ BTC/ ETH I would have would in no circumstances be a life changing sum of money within the next 2-5 years. End of December/ early January, I decided to convert the rest of my eth, neo, augur stack into 2 low cap projects that I think are going to make some noise in the future, regardless of market sentiment; projects/ companies that were contributing either a revolutionary technology or a radical business model that would have a chance at surviving the cull. 
 
-Additionally, I really wanted to a good trader. Crypto's volatility is the greatest opportunity in the history of finance, and I was not going to walk away from the table just because of a few small losses. Every great trader/ investor from James Simons to Ben Horowitz has experienced setbacks in their careers; it was the lessons they learnt and how they improved that made them the juggernauts they are today. I would be no different. 
+Additionally, I really wanted to a good trader. Bitcoin's volatility is the greatest trading opportunity in the history of finance, and I was not going to walk away from the table just because of a few small losses. Every great trader/ investor from Jim Simons to Ben Horowitz has experienced setbacks in their careers; it was the lessons they learnt and how they improved that made them the juggernauts they are today. I would be no different. 
 
 That's when I discovered Bitmex.  
 
