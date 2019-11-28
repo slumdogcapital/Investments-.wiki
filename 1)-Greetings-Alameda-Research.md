@@ -6,3 +6,6 @@ I started my trading career when I was in my 3rd year at Uni in September 2015 w
 
 
 
+
+
+
