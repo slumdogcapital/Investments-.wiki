@@ -1,8 +1,8 @@
 June 2017 - Present 
 
-["A Cyberpunk's Manifesto" ](https://www.activism.net/cypherpunk/manifesto.html) by Eric Hughes -- https://www.activism.net/cypherpunk/manifesto.html
+["A Cyberpunk's Manifesto" ](https://www.activism.net/cypherpunk/manifesto.html) by Eric Hughes 
 
-["The Hacker Wars"](https://www.youtube.com/watch?v=jYz9LU8o0mA), a Netflix documentary on Hacktivism -- 
+["The Hacker Wars"](https://www.youtube.com/watch?v=jYz9LU8o0mA), a Netflix documentary on Hacktivism 
 
 
 
