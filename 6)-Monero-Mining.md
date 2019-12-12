@@ -1,6 +1,10 @@
 June 2017 - Present 
 
-https://www.youtube.com/watch?v=jYz9LU8o0mA
+["A Cyberpunk's Manifesto" ](https://www.activism.net/cypherpunk/manifesto.html) by Eric Hughes -- https://www.activism.net/cypherpunk/manifesto.html
+
+["The Hacker Wars"](https://www.youtube.com/watch?v=jYz9LU8o0mA), a Netflix documentary on Hacktivism -- 
+
+
 
 I have been hobby mining Monero on and off on my personal computers for about 3 years. From June 2017 - December 2018, I mined on 2 2012 macbook pros using a smart miner app. When those macs expired, I joined the PC Master Race. As a newly anointed member, I used xmr-stak via the SupportXMR.com pool (https://supportxmr.com/#/home) on an AMD Ryzen 2700 CPU and an NVIDIA RTX 2070 GPU for about 1.3 kH/s at max capacity (750 H/s on the RTX, 500 H/s on the 2700). I do not overclock to preserve the lifetime of the components. With this set up , I profited 0.1999471214 XMR, approximately .007 $XMR per 24 hours of mining. However, due to the GPU/ resource intensive nature of Cryptonite, my computer gets very hot, very loud, and the performance decreases if I have any other tasks open. I have to open the glass case and shut down all other tasks. As a result, I could only really mine at night when I'm not using my computer for work. I was planning to invest in a Vega 64 command center, but scrapped those plans when the Monero devs announced they were forking to a new consensus algorithm, RandomX.
 
