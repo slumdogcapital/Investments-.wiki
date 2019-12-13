@@ -4,20 +4,20 @@ My retail altcoin trading career began in May 2017 when I sold my entire stock p
 
 To date, I have had accounts with: 
 
-Bitmex
-Binance (discontinued)
-Bittrex
-Bitmax
-Coinbase 
-Gemini
-Poloniex (discontinued)
-Kraken
-Nash
-TOKOK
-Huobi (discontinued) 
-Etherdelta (discontinued)
-Forkdelta
-RialtoTrade (discontinued)
+* Bitmex
+* Binance (discontinued)
+* Bittrex
+* Bitmax
+* Coinbase 
+* Gemini
+* Poloniex (discontinued)
+* Kraken
+* Nash
+* TOKOK
+* Huobi (discontinued) 
+* Etherdelta (discontinued)
+* Forkdelta
+* RialtoTrade (discontinued)
 
 
 I started with around $30K. My strategy was to accumulate as many coins of projects I was long term bullish about. The model was to dollar-average cost into projects--portion of my portfolio in USD to buy Eth dips, a portion of my Eth stack to buy alt dips. I'm not a maximalist in any sense; I thought eth was cheaper than bitcoin not only from a market cap standpoint, but also to send between exchanges/ wallets.  
