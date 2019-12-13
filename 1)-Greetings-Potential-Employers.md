@@ -6,6 +6,10 @@ I started my trading career when I was in my 3rd year at Uni in September 2015 w
 
 The common thread through all my investment decisions is a focus on fundamental analysis to identify kick ass projects/ companies in emerging technology/ economic/ political trends, and then the use of technical analysis to secure profitable entries/ grow my stake in the investment. 
 
+In the words of one of the greatest investors of all time, Michael Burry, ["I look for value wherever it can be found" ](https://youtu.be/-OzBI2r0Xb8?t=90)
+
+
+
 
 
 
