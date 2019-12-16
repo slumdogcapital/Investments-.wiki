@@ -1,12 +1,14 @@
 September 2015 - May 2017
 
-I traded stocks for 2 years before before going all in on crypto in May 2017. During those 2 years, my strategy was to identify macro political/ economic trends, then buy shares of kickass companies that dominated their markets within those trends. By the end of 2016, beginning of 2017, I added another leg to this strategy by selling 1 call and 1 put per 100 shares of PYPL/ NVDA with strikes prices at least 2-3 standard deviations away from current price. The idea is that if the strike prices are far enough apart, neither will be hit, or one will be hit, but never both. Selling a covered put on a appreciating asset is free money. Selling a covered call on an asset is a trading opportunity. If the strike price is high enough and exercised, you get paid a premium to take profit, which you would have ideally done anyways. 
+I traded stocks for 2 years before before going all in on crypto in May 2017. During those 2 years, my strategy was to identify macro political/ economic trends, then buy shares of kickass companies that dominated their markets within those trends. By the end of 2016, beginning of 2017, I added another leg to this strategy by selling 1 call and 1 put per 100 shares of PYPL/ NVDA with strikes prices at least 2-4 standard deviations away from current price. The idea is that if the strike prices are far enough apart, neither will be hit, or one will be hit, but never both. Selling a covered put on a appreciating asset is free money. Selling a covered call on an asset you'd be willing to sell at a certain price is getting paid to trade. If the strike price is high enough and exercised, you get paid a premium to take profit, which you would have ideally done anyways. This strategy allowed for a straightforward calculation of probability of profit.  
+
+I was active on 3 brokerages: 
 
 * Scottrade (Now part of TD Ameritrade)
 * Robinhood 
 * TastyTrade
 
-My biggest winners were the following (See "Robinhood Screenshots":
+My biggest winners were the following (See "Robinhood Screenshots" under the Code tab:
 
 1) Nvidia - At the time, I had no idea about this crypto cult. In fact, my investment thesis for Nvidia had nothing to do with cryptocurrency mining. The market was sleeping on Nvidia's explosive growth in [data centers](https://www.datacenterknowledge.com/archives/2016/11/11/nvidia-become-data-center-accelerator-company). Additionally, I'm a huge gamer, recently licensed member of the PC Master Race. It's physically impossible to be involved in PC gaming and not comprehend the vast reach of this juggernaut. Finally, I've been driving by Nvidia's Headquarters once a week off Montague Expressway in the San Jose section of the San Francisco Bay Area; it was destiny that I would become a shareholder. I classified Nvidia as a growth opportunity. 
 
