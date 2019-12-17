@@ -20,3 +20,10 @@ My biggest winners were the following (See "Robinhood Screenshots" under the Cod
 
 5) Kratos Defense & Security Solutions - My first purchase of Kratos was on . Ah my pride and joy, just kidding. I liken Kratos to finding the 900th ranked coin on coinmarketcap and then watching it balloon to 300th place.  When I found Kratos, it was a puny defense stock trading at less than ~$2.  The company had massive debt, and was hemorrhaging cash internally investing on its own drone, the UTAP-22 Mako. While the financials were trash, the company was on a roll with the defense department, earning new contracts at a rapid pace. I'm a bit of a military science fan; I took a "military science history" class with a bunch of ROTC students at Uni (I was the only civilian in the class). There I learned of the dominance of the predator/ reaper drones the U.S. Military uses from [General Atomics](https://www.fool.com/investing/general/2015/02/15/when-general-atomics-makes-a-drone-this-other-comp.aspx) and how prominent drones would become in the conflicts of the future. From that experience, I formed a bullish thesis on Kratos. Even if it's burning cash right now, there is a lot of room for growth in this industry. I classified Kratos as a r/wallstreetbets company--high risk, high reward. 
 
+Other companies I was trading but did not achieve a sizeable stake to classify them as a winner:
+
+1) AMD: [Su Bae](https://www.reddit.com/r/AMD_Stock/comments/b8zu5v/all_hail_su_bae/), [Zen](https://arstechnica.com/gadgets/2016/12/amd-zen-performance-details-release-date/)
+
+2) HASI: Hannon Armstrong Sustainable is a clean energy REIT with a +4% dividend yield. 
+
+3) Twitter: Trading under $20 when [The Chosen One](https://youtu.be/js4wcaPqSow?t=35) literally uses it everyday to announce policy decisions and move markets. Yeah. That's a buy. Somebody had to do it. 
