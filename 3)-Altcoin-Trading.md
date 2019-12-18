@@ -62,6 +62,6 @@ My investing portfolio would be small cap projects that had an actual value prop
 
 My trading portfolio would be exclusively focused on accumulating $XBT. Bitcoin's volatility is the greatest trading opportunity in the history of finance, and I was not going to quit after a small correction (even with the dip from 19K - 3K, bitcoin was still up 50% from when I first got into crypto in May 2017, when it was ~2K). Every great trader/ investor from Jim Simons to Ben Horowitz to Michael Burry to Sam-Bankman Fried has experienced setbacks in their careers; it was the lessons they learnt and how they improved that made them the investing juggernauts we look up to today. I would be no different. 
 
-This was around when I discovered Bitmex.  
+This was around when I discovered Bitmex dot com. 
 
  
