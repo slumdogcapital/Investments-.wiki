@@ -1,6 +1,6 @@
 May 2017 - December 2018
 
-My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. This was my Welcome to Crypto! moment. Currently, I trade XBT futures on bitmex, stake 2 coins, Elastos $ELA and Nash $NEX, and trade 1 alt on Bitmax, Alameda Research Token *cough* I mean FTX Exchange Token. 
+My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. This was my "Welcome to Crypto!" moment. Currently, I trade XBT futures on bitmex, stake 2 coins, Elastos $ELA and Nash Exchange Token $NEX, and trade 1 alt on Bitmax, Alameda Research Token *cough* I mean FTX Exchange Token. 
 
 
 To date, I have had accounts with: 
@@ -23,7 +23,7 @@ To date, I have had accounts with:
 
 I started with around $30K. My strategy was to accumulate as many coins of projects I was long term bullish about. The model was to dollar-average cost into projects-- a portion of my portfolio in USD to buy Eth dips, a portion of my Eth stack to buy alt dips. I'm not a maximalist in any sense; I thought eth was cheaper than bitcoin not only from a market cap standpoint, but also to send between exchanges/ wallets.  
 
-Given that this industry is only ~10 years old, a majority of my time was spent filtering out dozens if not hundreds of blockchain projects I was not bullish on. 
+Given that this industry is only ~10 years old, a majority of my time was spent filtering out dozens, if not hundreds of blockchain projects I was not bullish on. 
 
 My fundamental analysis was based on examining each individual project as holistically and thoroughly as possible. Reading their whitepapers, joining their stack exchanges/ discords/ telegrams, meeting them at conferences/ university blockchain club events, and engaging with the Crypto Twitter community. Generally, I looked at the following factors in no particular order: 
 
@@ -47,9 +47,15 @@ With this framework, I narrowed down my list of possible coins to trade to Eth, 
 
 1) Eth -  Largest development community, fair distribution, and most importantly, the blockchain upon which most coins on are built on or borrow from. Even most of its smart contract platform competitors either launched on ethereum or used the same consensus mechanism as Eth with some minor tweaks. 
 
-2) Neo - Interesting consensus mechanism compared to Eth. I did not buy into the "Chinese Ethereum" hype, but I thought the delegated Byzantine Fault Tolerance consensus mechanism was interesting at the time, as well as the 2 token model with the ability to program smart contracts in multiple languages. Da Hongfei, founder of Neo, is one of China's most well-connected blockchain figures, and China leads the world in blockchain development. 
+2) Neo - Interesting consensus mechanism compared to Eth. I did not buy into the "Chinese Ethereum" hype, but I thought the delegated Byzantine Fault Tolerance consensus mechanism was interesting at the time, as well as the 2 token model with the ability to program smart contracts in multiple languages. Da Hongfei, founder of Neo, is one of China's most well-connected blockchain figures, and China is one of the world's leaders in blockchain development. 
 
 3) Augur - decentralized prediction markets are intriguing, but my main interest in Augur was as a speculative, trading instrument. I observed a correlation in the 2017 bull market that when $ETH pumps, its application tokens would also pump. Of these projects, augur had the lowest, most distributed float, only $11,000,000, with 80% of the total token supply distributed to the public in the ICO. As a result I noticed Augur would pump much higher than most projects. A 3-6% pump on $ETH loosely resulted in an equivalent 6-10% pump in $REP. Augur presented an interesting solution to the oracle problem, but after the project's release, I began to look for an exit. Syncing a node is painful, the technical obstacles were mounting, the tokenomics were falling apart, 0 liquidity. The case against $REP was mounting, and eventually this was the first coin I exited.  
+
+The following were tokens that I did not invest in, but wanted to include on this list as part of my research experience: 
+
+1) MakerDao - I attended a [Stablecoin Panel](https://www.facebook.com/events/385213928903841/) at Stanford where I met Shannon Wu, MakerDao's Head of Content. Interesting idea, but I never invested. Dai rarely maintains its peg, and there are many stablecoins out there that have better redeemability. 
+
+2) ChainLink - I attended another [Stanford Blockchain Club Event](https://www.facebook.com/events/1092647387586651/) in which I met Dan Kochis, Chainlink's head of business development. I never became a $LINK marine, but that had nothing to do with the project. At the time I was focusing my disposable capital on learning how to trade the XBTUSD contracts on Bitmex. When it took off I was content watching from the sideline. 
 
 From about ~$30K in ~100 $ETH in May/ June 2017, I traded my way to 902 $NEO, $500 REP, ~<200 $GAS, and some private equity in a Slovenian Crypto trading start-up, for about $233K in January 2018. I took some profit, paid for a few living expenses, but I mainly continued trading these assets and was absolutely slaughtered by the bear market of 2018. At the low, my total crypto portfolio net worth had dwindled to sub $10K. After the final capitulation in November/ December, I decided to take a break from alts and re-evaulate my whole portfolio/ investing strategy.
 
