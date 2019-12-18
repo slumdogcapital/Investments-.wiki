@@ -21,3 +21,11 @@ Recently, I've been working on adding 2 legs to this strategy.
 The first involves FTX Exchange Token. I [observed](https://twitter.com/SlumdogCapital/status/1197460344534269953) an inverse relationship between FTT/ XBT and XBT/ USD. When $XBT decreases in USD value, $FTT will increase to maintain its USD range, and vice-versa. I have been experimenting with this information by hedging $XBT longs on Bitmex with a corresponding FTT spot buy on Bitmax. So far, this has been my most profitable trade of 2019. 
 
 The second involves opposite moves on the XBTUSD and XBTH20 contracts on Bitmex. This strategy is much more experimental and long-term oriented than the others I've listed, and so far I've only been burned. The math of the trade theoretically works out, but my execution so far has not. The idea is to short/ long XBTUSD in the direction of funding, and take the opposite corresponding move on XBTH20. Not only do I earn a small rate of return by collecting funding, but more importantly, I can hold a position longer without worrying about funding eating my margin. The problem is XBTH20 has a lot less liquidity than XBTUSD, and reacts more violently to price changes on the underlying. My stops have been getting blown past, but I'm working on staggering my stops across a wider range to combat this. With more practice, I think this can be a viable long-term strategy. 
+
+These are a few of my resources: 
+
+[Bitcoin Trading Challenge](https://www.youtube.com/channel/UC-dLWl8etTtPSGdbbcYffGw)
+
+[FTX Battle Royale](https://www.youtube.com/channel/UCewF-lnJXkcdX0DQ1ExFoVg)
+
+[FTX Official](https://www.youtube.com/channel/UC3r0upC_xJ9SvtaCKNUtosA/videos)
