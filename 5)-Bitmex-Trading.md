@@ -29,3 +29,8 @@ These are a few of my resources:
 [FTX Battle Royale](https://www.youtube.com/channel/UCewF-lnJXkcdX0DQ1ExFoVg)
 
 [FTX Official](https://www.youtube.com/channel/UC3r0upC_xJ9SvtaCKNUtosA/videos)
+
+[Venture Coinist Podcast](https://www.youtube.com/channel/UCxX8BeqpHQlVJAKoUMYXDOw)
+
+[Chico Crypto](https://www.youtube.com/channel/UCHop-jpf-huVT1IYw79ymPw)
+
