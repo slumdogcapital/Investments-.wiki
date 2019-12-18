@@ -1,6 +1,6 @@
 May 2017 - December 2018
 
-My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. Currently I am somewhere in between. 
+My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. Currently I am staking Elastos and Nash exchange, while trading XBT futures on Bitmex and FTX Exchange Token $FTT on Bitmax. 
 
 To date, I have had accounts with: 
 
@@ -20,13 +20,13 @@ To date, I have had accounts with:
 * RialtoTrade (discontinued)
 
 
-I started with around $30K. My strategy was to accumulate as many coins of projects I was long term bullish about. The model was to dollar-average cost into projects--portion of my portfolio in USD to buy Eth dips, a portion of my Eth stack to buy alt dips. I'm not a maximalist in any sense; I thought eth was cheaper than bitcoin not only from a market cap standpoint, but also to send between exchanges/ wallets.  
+I started with around $30K. My strategy was to accumulate as many coins of projects I was long term bullish about. The model was to dollar-average cost into projects-- a portion of my portfolio in USD to buy Eth dips, a portion of my Eth stack to buy alt dips. I'm not a maximalist in any sense; I thought eth was cheaper than bitcoin not only from a market cap standpoint, but also to send between exchanges/ wallets.  
 
 Given that this industry is only ~10 years old, a majority of my time was spent filtering out dozens if not hundreds of blockchain projects I was not bullish on. 
 
 My fundamental analysis was based on examining each individual project as holistically and thoroughly as possible. Reading their whitepapers, joining their stack exchanges/ discords/ telegrams, meeting them at conferences/ university blockchain club events, and engaging with the Crypto Twitter community. Generally, I looked at the following factors in no particular order: 
 
-1) Market: Does the market have a need for the project? Is there any utility provided? Are there competitors? How do they stack up? Is there a clear niche for this token? Bitcoin solved the double payment problem and introduced digital scarcity, decentralized computing. Eth the first smart contract platform and the blockchain upon which most coins are built on, Monero the default privacy coin. What market niche does this project serve, is it necessary/ useful, and is it part of a long-term trend in the future? 
+1) Market: Does the market have a need for the project? Is there any utility provided? Are there competitors? How do they stack up? Is there a clear niche for this token? Bitcoin solved the double payment problem and introduced digital scarcity, decentralized computing. Eth the first smart contract platform and the blockchain upon which most ICOs are launched on, Monero the default privacy coin. What market niche does this project serve, is it necessary/ useful, and is it part of a long-term trend in the future? 
 
 2) Tokenomics: What is the actual token used for? Is it a security or utility token? Is it supposed to be a store of value? Does the project even need the token to function? 
 
@@ -62,6 +62,6 @@ My investing portfolio would be small cap projects that had an actual value prop
 
 My trading portfolio would be exclusively focused on accumulating $XBT. Bitcoin's volatility is the greatest trading opportunity in the history of finance, and I was not going to quit after a small correction (even with the dip from 19K - 3K, bitcoin was still up 50% from when I first got into crypto in May 2017, when it was ~2K). Every great trader/ investor from Jim Simons to Ben Horowitz to Michael Burry to Sam-Bankman Fried has experienced setbacks in their careers; it was the lessons they learnt and how they improved that made them the investing juggernauts we look up to today. I would be no different. 
 
-This is when I discovered Bitmex.  
+This was around when I discovered Bitmex.  
 
  
