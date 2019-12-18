@@ -1,6 +1,7 @@
 May 2017 - December 2018
 
-My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. Currently I am staking Elastos and Nash exchange, while trading XBT futures on Bitmex and FTX Exchange Token $FTT on Bitmax. 
+My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. Somewhere in between the final 
+
 
 To date, I have had accounts with: 
 
@@ -46,11 +47,11 @@ With this framework, I narrowed down my list of possible coins to trade to Eth, 
 
 1) Eth - Vitalik's a genius. Largest development community, fair distribution, and most importantly, the blockchain upon which most coins on coinmarketcap are built on or borrow from. Even most of its competitors at the time used the same consensus mechanism as Eth with some minor tweaks. 
 
-2) Neo - Interesting consensus mechanism compared to Eth. I did not buy into the "Chinese Ethereum" hype, but I thought the delegated Byzantine Fault Tolerance consensus mechanism was interesting at the time, as well as the 2 token model with the ability to program smart contracts in multiple languages. Da Hongfei, founder of Neo, is one of China's most well-
+2) Neo - Interesting consensus mechanism compared to Eth. I did not buy into the "Chinese Ethereum" hype, but I thought the delegated Byzantine Fault Tolerance consensus mechanism was interesting at the time, as well as the 2 token model with the ability to program smart contracts in multiple languages. Da Hongfei, founder of Neo, is one of China's most well-connected blockchain figures, and China leads the world in blockchain development. 
 
 3) Augur - decentralized prediction markets are intriguing, but my main interest in Augur was as a speculative, trading instrument. I observed a correlation in the 2017 bull market that when $ETH pumps, its application tokens would also pump. Of these projects, augur had the lowest, most distributed float, only $11,000,000, with 80% of the total token supply distributed to the public in the ICO. As a result I noticed Augur would pump much higher than most projects. A 3-6% pump on $ETH loosely resulted in an equivalent 6-10% pump in $REP. Augur presented an interesting solution to the oracle problem, but after the project's release, I began to look for an exit. Syncing a node is painful, the technical obstacles were mounting, the tokenomics were falling apart, 0 liquidity. The case against $REP was mounting, and eventually this was the first coin I exited.  
 
-From about ~$30K in ~100 $ETH in May/ June 2017, I traded my way to 902 $NEO, $500 REP, ~<200 $GAS, and some private equity in a Slovenian Crypto trading start-up, for about $233K in January 2018. I took some profit, paid for a few living expenses, but I mainly continued trading these assets and was absolutely slaughtered by the bear market of 2018. At the low, my total crypto portfolio net worth had dwindled to sub $10K. After the final capitulation in November/ December, I decided to take a break from trading and re-evaulate my whole portfolio/ investing strategy. My shitcoin portfolio had dwindled to less than the stock portfolio I started investing in crypto with. So I changed up the gameplan. 
+From about ~$30K in ~100 $ETH in May/ June 2017, I traded my way to 902 $NEO, $500 REP, ~<200 $GAS, and some private equity in a Slovenian Crypto trading start-up, for about $233K in January 2018. I took some profit, paid for a few living expenses, but I mainly continued trading these assets and was absolutely slaughtered by the bear market of 2018. At the low, my total crypto portfolio net worth had dwindled to sub $10K. After the final capitulation in November/ December, I decided to take a break from alts and re-evaulate my whole portfolio/ investing strategy.
 
 2 weeks on the drawing board and I came up with my master plan. I concluded that road to the next altseason will be long, choppy, and unpredictable. I theorized that crypto market cycles move in waves, with the previous waves newcomers profiting off the inexperience and greed of the newcomers of the next wave. 
 
