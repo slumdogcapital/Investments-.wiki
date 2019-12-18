@@ -4,7 +4,7 @@ In the following pages, I recap the trades/ investments I have made over the pas
 
 I started my trading career when I was in my 3rd year at Uni in September 2015 with 6 grand that I had saved up from 3 years of student odd jobs, participating in research studies, and video game play-testing. It was a just a side hustle, but over the course of the next 4 years it would turn into my greatest obsession. By January of 2017, that 6 grand had grown to 30K in Nvidia, PayPal and other various stocks. On January 15, 2018, that 30K became 233K in Ethereum, Neo, Augur, and private equity in a Slovenian Crypto Trading start-up. 
 
-The common thread through all my investment decisions is a focus on fundamental analysis to identify kick ass projects/ companies in emerging technology/ economic/ political trends, and then the use of technical analysis to secure profitable entries/ grow my stake in the investment. 
+The common thread through all my investment decisions is a focus on fundamental analysis to identify badass projects/ companies in emerging technology/ economic/ political trends, and then the use of technical analysis to secure profitable entries/ grow my stake in the investment. 
 
 In the words of one of the greatest investors of all time, Michael Burry, ["I look for value wherever it can be found" ](https://youtu.be/-OzBI2r0Xb8?t=90)
 
