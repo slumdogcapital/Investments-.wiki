@@ -1,6 +1,6 @@
 May 2017 - December 2018
 
-My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. Somewhere in between the final 
+My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. This was my Welcome to Crypto! moment. Now, I trade XBT futures on bitmex, stake 2 coins, Elastos and Nash, and trade 1 alt on Bitmax, Alameda Research Token
 
 
 To date, I have had accounts with: 
@@ -45,7 +45,7 @@ My fundamental analysis was based on examining each individual project as holist
 
 With this framework, I narrowed down my list of possible coins to trade to Eth, Neo, Augur.
 
-1) Eth - Vitalik's a genius. Largest development community, fair distribution, and most importantly, the blockchain upon which most coins on coinmarketcap are built on or borrow from. Even most of its competitors at the time used the same consensus mechanism as Eth with some minor tweaks. 
+1) Eth -  Largest development community, fair distribution, and most importantly, the blockchain upon which most coins on are built on or borrow from. Even most of its smart contract platform competitors either launched on ethereum or used the same consensus mechanism as Eth with some minor tweaks. 
 
 2) Neo - Interesting consensus mechanism compared to Eth. I did not buy into the "Chinese Ethereum" hype, but I thought the delegated Byzantine Fault Tolerance consensus mechanism was interesting at the time, as well as the 2 token model with the ability to program smart contracts in multiple languages. Da Hongfei, founder of Neo, is one of China's most well-connected blockchain figures, and China leads the world in blockchain development. 
 
@@ -53,13 +53,11 @@ With this framework, I narrowed down my list of possible coins to trade to Eth, 
 
 From about ~$30K in ~100 $ETH in May/ June 2017, I traded my way to 902 $NEO, $500 REP, ~<200 $GAS, and some private equity in a Slovenian Crypto trading start-up, for about $233K in January 2018. I took some profit, paid for a few living expenses, but I mainly continued trading these assets and was absolutely slaughtered by the bear market of 2018. At the low, my total crypto portfolio net worth had dwindled to sub $10K. After the final capitulation in November/ December, I decided to take a break from alts and re-evaulate my whole portfolio/ investing strategy.
 
-2 weeks on the drawing board and I came up with my master plan. I concluded that road to the next altseason will be long, choppy, and unpredictable. I theorized that crypto market cycles move in waves, with the previous waves newcomers profiting off the inexperience and greed of the newcomers of the next wave. 
-
-The way crypto works is when the new people buy in, 99% of them get burned and leave, the few that stay, profit, and dump on the next wave of holders, and the cycle repeats. 
+2 weeks on the drawing board and I came up with my master plan. I concluded that road to the next bull market will be long, choppy, and unpredictable. I theorized that crypto market cycles move in waves, with the previous waves newcomers profiting off the inexperience and greed of the newcomers of the next wave.
 
 Furthermore, the landscape was changing. Exchanges were closing off services to the United States. ICOs were failing left and right, exit scamming, or running out of funds to continue operations. Selling my alt portfolio into USD/ BTC/ ETH right would not only be selling the all time low, but also the amount of USD/ BTC/ ETH I would have would in no circumstances be a life changing sum of money within the next 2-5 years. I needed to hold my investments off exchanges but also wanted a chance at a higher ROI than simply holding BTC/ Eth/ XMR. End of December/ early January, I decided to split my alt stack into a small cap investing portfolio and a trading portfolio. 
 
-My investing portfolio would be small cap projects that had an actual value proposition that was not satisfied by Bitcoin, Monero, or Ethereum, and that actually had a chance at outperforming the aforementioned in a 3-5 year time horizon. According to my research, Bitcoin would be the store of value, Monero the cryptocurrency for private transactions, and Ethereum, well, there's a lot going for and against it. I viewed this portfolio as the investment in the "next wave". I viewed these alts as start-up investments. 3-5 year time horizon, illiquid, boom or bust projects that would either make for a funny story I tell at a bar or a legendary investment I flex on my Linkedin connections (jk). My choices so far have been Nash Exchange, Elastos, and Alameda Research Token *Cough* I mean FTX Exchange Token.
+My investing portfolio would be small cap projects that had an actual value proposition that was not satisfied by Bitcoin, Monero, or Ethereum, and that actually had a chance at outperforming the aforementioned in a 3-5 year time horizon. I viewed this portfolio as the investment in the "next wave". I viewed these alts as start-up investments. 3-5 year time horizon, illiquid, boom or bust projects that would either make for a funny story I tell at a bar or a legendary investment I flex on my LinkedIn connections (jk). My choices so far have been Nash Exchange, Elastos, and Alameda Research Token *Cough* I mean FTX Exchange Token.
 
 My trading portfolio would be exclusively focused on accumulating $XBT. Bitcoin's volatility is the greatest trading opportunity in the history of finance, and I was not going to quit after a small correction (even with the dip from 19K - 3K, bitcoin was still up 50% from when I first got into crypto in May 2017, when it was ~2K). Every great trader/ investor from Jim Simons to Ben Horowitz to Michael Burry to Sam-Bankman Fried has experienced setbacks in their careers; it was the lessons they learnt and how they improved that made them the investing juggernauts we look up to today. I would be no different. 
 
