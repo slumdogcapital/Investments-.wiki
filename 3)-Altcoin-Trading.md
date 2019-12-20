@@ -1,7 +1,6 @@
 May 2017 - December 2018
 
-My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. This was my "Welcome to Crypto!" moment. Currently, I trade XBT futures on bitmex, stake 2 coins, Elastos $ELA and Nash Exchange Token $NEX, and trade 1 alt on Bitmax, Alameda Research Token *cough* I mean FTX Exchange Token. 
-
+My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. This was my "Welcome to Crypto!" moment. Currently, I'm only involved with 3 alts. I stake Elastos $ELA and Nash Exchange Token $NEX, and I trade Alameda Research Token *cough* I mean FTX Exchange Token on Bitmax. 
 
 To date, I have had accounts with: 
 
@@ -21,11 +20,11 @@ To date, I have had accounts with:
 * RialtoTrade (discontinued)
 
 
-I started with around $30K. My strategy was to accumulate as many coins of projects I was long term bullish about. The model was to dollar-average cost into projects-- a portion of my portfolio in USD to buy Eth dips, a portion of my Eth stack to buy alt dips. I'm not a maximalist in any sense; I thought eth was cheaper than bitcoin not only from a market cap standpoint, but also to send between exchanges/ wallets.  
+I started with around $30K. My strategy was to accumulate as many coins of projects I was long term bullish about. The model was to dollar-average cost into projects-- a portion of my portfolio in USD to buy Eth dips, a portion of my Eth stack to buy alt dips. I'm not a maximalist in any sense; I look for value wherever I can find it. I thought eth was cheaper than bitcoin not only from a market cap standpoint, but also to send between exchanges/ wallets.  
 
 Given that this industry is only ~10 years old, a majority of my time was spent filtering out dozens, if not hundreds of blockchain projects I was not bullish on. 
 
-My fundamental analysis was based on examining each individual project as holistically and thoroughly as possible. Reading their whitepapers, joining their stack exchanges/ discords/ telegrams, meeting them at conferences/ university blockchain club events, and engaging with the Crypto Twitter community. Generally, I looked at the following factors in no particular order: 
+My fundamental analysis was based on evaluating each project as a tokenized start-ups/ penny stocks. Reading their whitepapers, joining their stack exchanges/ discords/ telegrams, meeting them at conferences/ university blockchain club events, and engaging with the Crypto Twitter community. Generally, I looked at the following factors in no particular order: 
 
 1) Market: Does the market have a need for the project? Is there any utility provided? Are there competitors? How do they stack up? Is there a clear niche for this token? Bitcoin solved the double payment problem and introduced digital scarcity, decentralized computing. Eth the first smart contract platform and the blockchain upon which most ICOs are launched on, Monero the default privacy coin. What market niche does this project serve, is it necessary/ useful, and is it part of a long-term trend in the future? 
 
