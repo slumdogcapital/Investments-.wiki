@@ -1,6 +1,6 @@
 May 2017 - December 2018
 
-My retail altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. This was my "Welcome to Crypto!" moment. Currently, I'm only involved with 3 alts. I stake Elastos $ELA and Nash Exchange Token $NEX, and I trade Alameda Research Token *cough* I mean FTX Exchange Token on Bitmax. 
+My altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I fell down the rabbit hole, creating accounts on multiple exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. This was my "Welcome to Crypto!" moment. Currently, I'm only involved with 3 alts. I stake Elastos $ELA and Nash Exchange Token $NEX, and I trade FTX Exchange Token on Bitmax. 
 
 To date, I have had accounts with: 
 
