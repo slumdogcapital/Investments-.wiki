@@ -8,9 +8,9 @@ I was active on 3 brokerages:
 * Robinhood 
 * TastyTrade
 
-My biggest winners were the following (See "Robinhood Screenshots" under the Code tab:
+My biggest winners were the following (See <> Code tab):
 
-1) Nvidia - At the time, I had no idea about this crypto cult. In fact, my investment thesis for Nvidia had nothing to do with cryptocurrency mining. The market was sleeping on Nvidia's explosive growth in [data centers](https://www.datacenterknowledge.com/archives/2016/11/11/nvidia-become-data-center-accelerator-company). Additionally, I'm a huge gamer, recently licensed member of the PC Master Race. It's physically impossible to be involved in PC gaming and not comprehend the vast reach of this juggernaut. Finally, I've been driving by Nvidia's Headquarters once a week off Montague Expressway in the San Jose section of the San Francisco Bay Area; it was destiny that I would become a shareholder. I classified Nvidia as a growth opportunity. 
+1) Nvidia - At the time, I had no idea about this crypto cult. My investment thesis for Nvidia had nothing to do with cryptocurrency mining. The market was sleeping on Nvidia's explosive growth in [data centers](https://www.datacenterknowledge.com/archives/2016/11/11/nvidia-become-data-center-accelerator-company). Additionally, I'm a huge gamer. Since birth, I've been watching [Nvidia's gaming intros](https://www.youtube.com/watch?v=9rOFlO1YPvo) for as long as I can remember. It's physically impossible to be involved in PC gaming and not comprehend the vast reach of this company's products. Finally, I've been driving by Nvidia's Headquarters once a week off Montague Expressway in the San Jose section of the San Francisco Bay Area; it was destiny that I would become a shareholder. I classified Nvidia as a growth opportunity. 
 
 2) Paypal -  Venmo had taken the retail payments industry by storm yet Paypal had not figured out a way to monetize the app. Once they did, I surmised that this would not only boost the stock price, but further cement Paypal's lead over Apple Pay/ Samsung Pay. At the time, PayPal offered services in nearly 120 currencies while Apple Pay/ Samsung Pay were at less than ~30-40 each. I classified PayPal as a growth opportunity. 
 
