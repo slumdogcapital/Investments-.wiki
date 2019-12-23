@@ -24,6 +24,4 @@ Monero of course like every project is not without  its challenges. For starters
 
 Monero also has had and will continue to have its fair share of  [privacy concerns](https://www.wired.com/story/monero-privacy/). Prior to 2017, [a significant fraction (91%) of non-RingCT Monero transactions with one or more mixins are deducible (i.e., contain at least one deducible mixin), and therefore can be conclusively traced.   ](https://arxiv.org/pdf/1704.04299/). 
 
-As prominent monero developer fluffypony stated in the Wired article under the "privacy concerns" hyperlink, "Privacy isn't a thing you achieve, it's a constant cat-and-mouse battle", where new technology makes old privacy techniques obsolete. Development must be constantly evolving. As an investor/ miner/ citizen, it is my duty to advocate for what I reasonably believe is best for the network. 
-
-I so far have enjoyed my RandomX experience so far. If the community finds a better consensus algorithm, I will be all for it. 
+As prominent monero developer fluffypony stated in the Wired article under the "privacy concerns" hyperlink, "Privacy isn't a thing you achieve, it's a constant cat-and-mouse battle", where new technology makes old privacy techniques obsolete. Development must be constantly evolving. As an investor/ miner/ citizen, it is my duty to advocate for what I reasonably believe is best for the network. If the community finds a better consensus algorithm, I will be all for it. 
