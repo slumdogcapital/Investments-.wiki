@@ -2,7 +2,7 @@ May 2017 - December 2018
 
 My altcoin trading career began in May 2017 when I sold my entire stock portfolio to buy eth on *gulps* coinbase in May/ June 2017. From there I moved to other exchanges, trading various shitcoins, riding the bull market up, and getting slaughtered by the bear market down. Welcome to Crypto! 
 
-Currently, I'm only involved with 5 alts. I stake Elastos $ELA and Nash Exchange Token $NEX. I trade/ hodl FTX Exchange Token on Bitmax. I mine Monero and am accumulating $BAT through Brave browser's ad rewards system. 
+Currently, I'm only involved with 5 alts. I stake Elastos $ELA and Nash Exchange Token $NEX. I trade/ hodl FTX Exchange Token on Bitmax. I mine Monero, and I am accumulating $BAT through Brave browser's ad rewards system. 
 
 To date, I have had accounts with: 
 
