@@ -14,4 +14,6 @@ Yet somehow this ended up as my most profitable trade in terms of ROI of the 201
 
 Overall, Rialto was an incredibly random and fantastic learning/ investing experience. I learned a lot about start-ups, acquired some private equity independently without working for an institution or being an accredited investor, and made a couple $ETH. [Damn it feels good to be a banker](https://youtu.be/ROlDmux7Tk4?t=190). 
 
+February 2020 - Present 
+
 2) [TradeLayer](http://www.tradelayer.org/)is a decentralized derivatives/ currency protocol running on the bitcoin/ litecoin blockchains. Using multi-sig trade channels and decentralized derivatives, Tradelayer allows for the issuance of audit-able, fiat-denominated bearer currency backed by cryptocurrency. Liquid markets in on-chain derivatives allow users to create currency units, backed by bitcoin or litecoin, in their desired fiat denomination AKA dollars backed by Bitcoin or Rupees backed by litecoin. 
