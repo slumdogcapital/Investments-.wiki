@@ -1,4 +1,4 @@
-Rialto Trade -- October 2017 - Present 
+_**Rialto Trade**_ -- October 2017 - Present 
 
 Rialto Trade is a discontinued Slovenian arbitrage and liquidity provider start-up I invested in during the height of the 2017 ICO craze. The original business model was to develop arbitrage, marketmaking, and trading algorithms with ICO funds, and then distribute profits to investors through a token dividend. Rialto distributed 75,000,000 out of a possible 100,000,000 $XRL tokens in the public sale, raising ~$10,000,000.  
 
@@ -14,6 +14,6 @@ Yet somehow this ended up as my most profitable trade in terms of ROI of the 201
 
 Overall, Rialto was an incredibly random and fantastic learning/ investing experience. I learned a lot about start-ups, acquired some private equity independently without working for an institution or being an accredited investor, and made a couple $ETH. [Damn it feels good to be a banker](https://youtu.be/ROlDmux7Tk4?t=190). 
 
-TradeLayer -- February 2020 - Present 
+_**TradeLayer**_ -- February 2020 - Present 
 
-2) [TradeLayer](http://www.tradelayer.org/)is a decentralized derivatives/ currency protocol running on the bitcoin/ litecoin blockchains. Using multi-sig trade channels and decentralized derivatives, Tradelayer allows for the issuance of audit-able, fiat-denominated bearer currency backed by cryptocurrency. Liquid markets in on-chain derivatives allow users to create currency units, backed by bitcoin or litecoin, in their desired fiat denomination AKA dollars backed by Bitcoin or Rupees backed by litecoin. 
+[TradeLayer](http://www.tradelayer.org/) is a decentralized derivatives/ currency protocol running on the bitcoin/ litecoin blockchains. Using multi-sig trade channels and decentralized derivatives, Tradelayer allows for the issuance of audit-able, fiat-denominated bearer currency backed by cryptocurrency. Liquid markets in on-chain derivatives allow users to create currency units, backed by bitcoin or litecoin, in their desired fiat denomination AKA dollars backed by Bitcoin or Rupees backed by litecoin. 
