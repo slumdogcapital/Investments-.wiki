@@ -1,3 +1,6 @@
+I've invested in 2 crypto start-ups. 
+
+
 _**Rialto Trade**_ -- October 2017 - Present 
 
 Rialto Trade is a discontinued Slovenian arbitrage and liquidity provider start-up I invested in during the height of the 2017 ICO craze. The original business model was to develop arbitrage, marketmaking, and trading algorithms with ICO funds, and then distribute profits to investors through a token dividend. Rialto distributed 75,000,000 out of a possible 100,000,000 $XRL tokens in the public sale, raising ~$10,000,000.  
