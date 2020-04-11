@@ -1,4 +1,4 @@
-and [Welcome](https://giphy.com/gifs/Q5dZrcwonusW1z7Q6Y/html5) to my garage hedge fund's github.
+and welcome to my garage hedge fund's github.
 
 In the following pages, I recap the trades/ investments I have made over the past 5 years. I detail reasons for entry, exit, and performance.  My goal is to demonstrate my research skills, modeling abilities, risk management, depth of experience, and track record of success. I have attached as many screenshots/ excel files as possible to verify my work in the <>Code section. 
 
